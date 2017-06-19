@@ -45,6 +45,21 @@ During this process, the raw water is taken in and stored in a tank.
 - P-101: pumps water from raw water tank to P2
 - P-102: backup for P-101
 
+### Expected behavior
+Actuators MV and P have the value 2 when water is flowing, 1 when water is blocked
+
+Flow (FIT-101) is directly linked to the valve (MV-101) state.
+- When the valve is open (value = 2), the flow is positive.
+- When the valve is closed (value = 1), the flow is null.
+![](https://github.com/laure-delisle/SWaT/blob/master/img/valve_flow.png)
+
+Tank level (LIT-101) is linked to the valve (MV-101) state and the pump (P-101) state.
+- When the valve and the pump are both open (2, 2) or both closed (1, 1), the level is steady.
+- When the valve is open but the pump is closed (2, 1), the level increases as water enters the tank and doesn't leave.
+- When the valve is closed but the pump is open (1, 2), the level decreases as no water enters the tank and some leaves.
+![](https://github.com/laure-delisle/SWaT/blob/master/img/tank_level.png)
+
+
 ## P2 - chemical dosing
 During this process, the quality of the water (conductivity, pH, ORP) is assessed. 
 
