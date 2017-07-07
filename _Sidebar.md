@@ -1,1 +1,0 @@
-# Google cloud server for data processing and modeling
