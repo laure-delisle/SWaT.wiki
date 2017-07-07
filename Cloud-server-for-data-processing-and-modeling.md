@@ -1,7 +1,7 @@
 
 ##### Purpose of this server is to implement a way to do all the heavy lifting remotely when data can not be processed on the laptops/local systems.
 
-##### Click on the URL here [http://gcp_server:8123](http://104.198.130.175:8123)
+##### Click on the URL here [http://nbserver:8123](http://104.198.130.175:8123)
 
 ##### Use the password to login to the Jupyter notebook server
 ![login page](https://lh4.googleusercontent.com/X7RClI9LktXNVVYo88Bi9iHhi7sSgY_dcJBR-AWl9ysNIUJ2kot1LfdtgtFG2nQtr_FwxLHs=w1655-h985)
